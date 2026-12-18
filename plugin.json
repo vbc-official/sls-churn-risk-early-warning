@@ -1,0 +1,17 @@
+{
+  "name": "sls-churn-risk-early-warning",
+  "displayName": "Hệ thống cảnh báo sớm nguy cơ rời bỏ (Churn) và kịch bản giữ chân",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sls-churn-risk-early-warning",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Hệ thống cảnh báo sớm nguy cơ rời bỏ (Churn) và kịch bản giữ chân - Xây dựng mô hình Điểm sức khỏe khách hàng (Customer Health Score) | AI Skill Bán hàng B2B & CRM",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill sls-churn-risk-early-warning cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho sls-churn-risk-early-warning"
+  ]
+}
